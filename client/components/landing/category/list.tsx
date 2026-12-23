@@ -5,10 +5,12 @@ import { useQuery } from "@tanstack/react-query";
 import { get } from "@/api/category.api";
 import { TCategory } from "@/types/category.types";
 import { useProduct } from "@/hooks/product.hook";
+import { hitWebhook } from "@/api/test.api";
 
 const CategoryList = () => {
   const { productByCategory } = useProduct();
-  console.log(productByCategory);
+  hitWebhook();
+  // console.log(productByCategory);
   const { isLoading, data } = useQuery({
     queryFn: get,
     queryKey: ["get-all-category"],

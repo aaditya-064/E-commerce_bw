@@ -54,7 +54,7 @@ const Cart = () => {
     total += i.price;
   });
 
-  const removeProduct = (id) => {
+  const removeProduct = (id: string) => {
     console.log("Product removed", id);
   };
 
